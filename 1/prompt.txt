@@ -96,3 +96,19 @@ The serialized check took about 50 minutes. I’ll check available resources bef
 ---
 
 So it’s still not merge ready? Tell me exactly what is left and how to verify it without another 50-minute run. Keep everything local.
+
+---
+
+Give me these stats.&#x20;
+
+- is this still a legit feature?
+- If yes, Is the implmentation completed, (i am talking about code.)
+- Do only this no tests no gates nothing.
+
+
+
+Complete the code implementation, commit everything in multiple commits, create a local PR. make it merge ready
+
+
+
+don't run no tests, checks till the time I give green check.
