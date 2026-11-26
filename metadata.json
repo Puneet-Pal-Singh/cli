@@ -3,7 +3,7 @@
   "checkpoint_id": "01M8C40RH5GQ1CPCQ27FZD3YRF",
   "strategy": "manual-commit",
   "branch": "fix/staged-transcript-ownership",
-  "checkpoints_count": 7,
+  "checkpoints_count": 14,
   "files_touched": null,
   "sessions": [
     {
@@ -19,13 +19,20 @@
       "compact_transcript": "/1/transcript.jsonl",
       "content_hash": "/1/content_hash.txt",
       "prompt": "/1/prompt.txt"
+    },
+    {
+      "metadata": "/2/metadata.json",
+      "transcript": "/2/full.jsonl",
+      "compact_transcript": "/2/transcript.jsonl",
+      "content_hash": "/2/content_hash.txt",
+      "prompt": "/2/prompt.txt"
     }
   ],
   "token_usage": {
-    "input_tokens": 12428,
+    "input_tokens": 13543,
     "cache_creation_tokens": 0,
-    "cache_read_tokens": 631680,
-    "output_tokens": 2770,
-    "api_call_count": 5
+    "cache_read_tokens": 828928,
+    "output_tokens": 3816,
+    "api_call_count": 6
   }
 }
