@@ -46,3 +46,19 @@ Bro first find the root cause of both failures and tell me whether the code or t
 Is it our code bug?? yes or no?
 if yes we should fix it?
 if no we should still fix it? does someonw already added a PR for this patch????
+
+---
+
+Give me these stats.&#x20;
+
+- is this still a legit feature?
+- If yes, Is the implmentation completed, (i am talking about code.)
+- Do only this no tests no gates nothing.
+
+
+
+Complete the code implementation, commit everything in multiple commits, create a local PR. make it merge ready
+
+
+
+don't run no tests, checks till the time I give green check.
