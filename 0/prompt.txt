@@ -1,0 +1,10 @@
+The cli checks runs for several minutes in every chat and also take lots of space how to fix this issue???
+
+---
+
+The agent told it was the agents.md issue, it said to run check beofre every commit?
+did we wrote that rules???
+
+---
+
+Find more red flags in this agents.md?
