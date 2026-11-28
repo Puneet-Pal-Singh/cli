@@ -1,0 +1,68 @@
+{
+  "cli_version": "0.10.6",
+  "checkpoint_id": "01M8HKYY0532PM9ERBC8VREKTA",
+  "session_id": "01a1d577-a0d8-7891-a1c4-7ef9dfa7efd1",
+  "strategy": "manual-commit",
+  "created_at": "2026-11-28T17:41:31.930551Z",
+  "branch": "fix/preserve-concurrent-checkpoint-sessions",
+  "checkpoints_count": 1,
+  "save_step_count": 1,
+  "files_touched": [
+    "cmd/entire/cli/strategy/checkpoint_replay_test.go",
+    "cmd/entire/cli/strategy/checkpoint_replay_tree_test.go",
+    "cmd/entire/cli/strategy/metadata_reconcile.go",
+    "docs/architecture/ref-checkpoint-backend.md",
+    "docs/development/checkpoint-implementation.md"
+  ],
+  "agent": "Codex",
+  "model": "gpt-6.1-sol",
+  "turn_id": "70d001db15f3",
+  "compact_transcript_start": 0,
+  "token_usage": {
+    "input_tokens": 1360106,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 75084416,
+    "output_tokens": 353462,
+    "api_call_count": 3
+  },
+  "session_metrics": {
+    "turn_count": 1
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-11-28T17:41:31.917648Z",
+    "agent_lines": 0,
+    "agent_removed": 0,
+    "human_added": 0,
+    "human_modified": 15,
+    "human_removed": 152,
+    "total_committed": 0,
+    "total_lines_changed": 167,
+    "agent_percentage": 0,
+    "metric_version": 2
+  },
+  "prompt_attributions": [
+    {
+      "checkpoint_number": 1,
+      "user_lines_added": 2002,
+      "user_lines_removed": 15,
+      "agent_lines_added": 0,
+      "agent_lines_removed": 0,
+      "user_added_per_file": {
+        ".codex/config.toml": 3,
+        "AGENTS.override.md": 32,
+        "CONTRIBUTION_TRACKER.md": 1333,
+        "cmd/entire/cli/strategy/checkpoint_replay_test.go": 77,
+        "cmd/entire/cli/strategy/checkpoint_replay_tree_test.go": 61,
+        "cmd/entire/cli/strategy/metadata_reconcile.go": 12,
+        "docs/architecture/ref-checkpoint-backend.md": 1,
+        "docs/development/checkpoint-implementation.md": 1,
+        "opencode_tracker.md": 482
+      },
+      "user_removed_per_file": {
+        "cmd/entire/cli/strategy/metadata_reconcile.go": 13,
+        "docs/architecture/ref-checkpoint-backend.md": 1,
+        "docs/development/checkpoint-implementation.md": 1
+      }
+    }
+  ]
+}
