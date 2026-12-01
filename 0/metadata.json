@@ -1,0 +1,82 @@
+{
+  "cli_version": "0.10.6",
+  "checkpoint_id": "01M8RYGH32SMRBHEF92J5Z3SCB",
+  "session_id": "01a2280a-3c8e-74a2-9f39-f5790bfb4439",
+  "strategy": "manual-commit",
+  "created_at": "2026-12-01T14:00:36.405154Z",
+  "branch": "fix/preserve-concurrent-checkpoint-sessions",
+  "checkpoints_count": 2,
+  "save_step_count": 2,
+  "files_touched": [
+    "CONTRIBUTION_TRACKER.md",
+    "cmd/entire/cli/strategy/checkpoint_replay_test.go",
+    "cmd/entire/cli/strategy/checkpoint_replay_tree_test.go",
+    "cmd/entire/cli/strategy/metadata_reconcile.go",
+    "docs/architecture/ref-checkpoint-backend.md",
+    "docs/development/checkpoint-implementation.md"
+  ],
+  "agent": "Codex",
+  "model": "gpt-6.2-sol",
+  "turn_id": "cfd27b03c89e",
+  "compact_transcript_start": 0,
+  "token_usage": {
+    "input_tokens": 143325,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 3757824,
+    "output_tokens": 16016,
+    "api_call_count": 36
+  },
+  "session_metrics": {
+    "turn_count": 2
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-12-01T14:00:36.311524Z",
+    "agent_lines": 0,
+    "agent_removed": 0,
+    "human_added": 1289,
+    "human_modified": 167,
+    "human_removed": 0,
+    "total_committed": 1289,
+    "total_lines_changed": 1456,
+    "agent_percentage": 0,
+    "metric_version": 2
+  },
+  "prompt_attributions": [
+    {
+      "checkpoint_number": 1,
+      "user_lines_added": 2091,
+      "user_lines_removed": 15,
+      "agent_lines_added": 0,
+      "agent_lines_removed": 0,
+      "user_added_per_file": {
+        ".codex/config.toml": 3,
+        "AGENTS.override.md": 32,
+        "CONTRIBUTION_TRACKER.md": 1414,
+        "cmd/entire/cli/strategy/checkpoint_replay_test.go": 77,
+        "cmd/entire/cli/strategy/checkpoint_replay_tree_test.go": 61,
+        "cmd/entire/cli/strategy/metadata_reconcile.go": 12,
+        "docs/architecture/ref-checkpoint-backend.md": 1,
+        "docs/development/checkpoint-implementation.md": 1,
+        "error.log": 8,
+        "opencode_tracker.md": 482
+      },
+      "user_removed_per_file": {
+        "cmd/entire/cli/strategy/metadata_reconcile.go": 13,
+        "docs/architecture/ref-checkpoint-backend.md": 1,
+        "docs/development/checkpoint-implementation.md": 1
+      }
+    },
+    {
+      "checkpoint_number": 2,
+      "user_lines_added": 1476,
+      "user_lines_removed": 0,
+      "agent_lines_added": 642,
+      "agent_lines_removed": 15,
+      "user_added_per_file": {
+        ".codex/config.toml": 3,
+        "AGENTS.override.md": 32,
+        "CONTRIBUTION_TRACKER.md": 1441
+      }
+    }
+  ]
+}
