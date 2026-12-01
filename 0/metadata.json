@@ -1,0 +1,56 @@
+{
+  "cli_version": "0.10.6",
+  "checkpoint_id": "01M8S3Y8SPSNY4CDVV01S9Y252",
+  "session_id": "01a22cca-03f9-7621-8781-f215aef76e2d",
+  "strategy": "manual-commit",
+  "created_at": "2026-12-01T15:35:29.016172Z",
+  "branch": "fix/preserve-concurrent-checkpoint-sessions",
+  "checkpoints_count": 1,
+  "save_step_count": 1,
+  "files_touched": [
+    "AGENTS.override.md",
+    "CONTRIBUTION_TRACKER.md",
+    "cmd/entire/cli/strategy/checkpoint_replay_test.go",
+    "cmd/entire/cli/strategy/checkpoint_replay_tree_test.go",
+    "cmd/entire/cli/strategy/metadata_reconcile.go",
+    "docs/architecture/ref-checkpoint-backend.md",
+    "docs/development/checkpoint-implementation.md",
+    "error.log",
+    "opencode_tracker.md"
+  ],
+  "agent": "Codex",
+  "model": "gpt-6.2-sol",
+  "turn_id": "b81fa8cf83ee",
+  "compact_transcript_start": 0,
+  "token_usage": {
+    "input_tokens": 147491,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 2928512,
+    "output_tokens": 18972,
+    "api_call_count": 29
+  },
+  "session_metrics": {
+    "turn_count": 1
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-12-01T15:35:28.941071Z",
+    "agent_lines": 0,
+    "agent_removed": 0,
+    "human_added": 0,
+    "human_modified": 15,
+    "human_removed": 655,
+    "total_committed": 15,
+    "total_lines_changed": 670,
+    "agent_percentage": 0,
+    "metric_version": 2
+  },
+  "prompt_attributions": [
+    {
+      "checkpoint_number": 1,
+      "user_lines_added": 0,
+      "user_lines_removed": 0,
+      "agent_lines_added": 0,
+      "agent_lines_removed": 0
+    }
+  ]
+}
