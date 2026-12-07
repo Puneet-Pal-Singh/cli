@@ -1,0 +1,132 @@
+# AGENTS.md instructions for /Users/puneetpalsingh/Documents/Code/OSSplayground/Entire/cli
+
+<INSTRUCTIONS>
+# Global agent instructions
+
+## Do not add or maintain test files
+
+- Do not write, update, or add test files, fixtures, test scripts, or test
+  registrations.
+- When implementation encounters an existing test file in scope, remove it
+  instead of updating it. Preserve unrelated files and uncommitted work.
+- Prioritize production behavior and hands-on product verification. Run
+  required existing CI gates and report verification gaps.
+- Pass these instructions explicitly to every subagent and Cloud agent.
+
+## Keep planning and architecture documents out of Git
+
+- Never stage, commit, push, or include planning or architecture documents in a
+  pull request. This applies to new and already tracked documents, including
+  plans, LLDs, design notes, architecture documents and capability-ownership
+  ledgers, wherever they are stored.
+- Keep these documents and their updates local. Do not delete local copies or
+  rewrite Git history to enforce this rule.
+- Before every commit, inspect the staged paths and diff. Before merging a PR,
+  inspect its changed paths and exclude planning/architecture document changes
+  from the PR while preserving local copies. Ignore rules alone do not protect
+  already tracked files.
+- Apply this rule to all delegated work. Explicitly pass it to every subagent
+  and Cloud agent, including agents that cannot read this global file.
+
+## Commit small tasks separately
+
+- Commit each coherent task separately as it is completed. Keep each commit
+  independently understandable and order commits so prerequisites come first.
+- For changes touching around 20 files, make at least five task-sized commits.
+  Use seven or eight when the work naturally breaks into that many tasks.
+- Group by the work being done. Avoid arbitrary file splits and empty commits.
+- Pass this rule explicitly to every subagent and Cloud agent.
+
+These are agent instructions. Do not modify configuration files to install or
+enforce this rule.
+
+--- project-doc ---
+
+# Local Entire contribution coordination
+
+First read and follow `CLAUDE.md` in this checkout in full. This local discovery
+file supplements those repository rules; it does not relax or replace them.
+Keep the existing `AGENTS.md` symlink intact.
+
+Before finding, choosing, implementing or reporting contribution work, read the
+canonical shared tracker:
+`/Users/puneetpalsingh/Documents/Code/OSSplayground/Entire/cli/CONTRIBUTION_TRACKER.md`.
+
+Update that file when findings, ownership, decisions or implementation stages
+change. Preserve stable IDs and other chats' edits. Recheck dated public evidence
+before claiming availability. Record the working chat/worktree before starting a
+fix. Test-only work is not implementation, and an open PR is not a merged fix.
+Do not revive ideas the user dropped or duplicate another contributor's claim.
+
+Keep this pointer and the tracker local, out of upstream PRs. For a new worktree,
+carry this pointer forward and keep using the canonical file; do not fork the
+tracker. Existing running chats may need an explicit instruction to read it.
+
+Before starting any new implementation, require PASS on all three tracker gates:
+current legitimate failure/measurement, substantial justified engineering scope,
+and fresh novelty/ownership clearance including inline PR review comments.
+Unknown is HOLD. Existing exact reports fail the user’s strict novelty gate even
+if still unfixed. Only READY permits new implementation; existing work and dated
+historical recommendations do not bypass this rule.
+
+Commit policy for this contribution batch: one coherent task scope per commit,
+including its regression tests. No unrelated multi-task bundles or intentionally
+failing commits. Run `mise run check` before every commit and latest formatting
+then `mise run lint` before every push. See the canonical tracker for the
+authorized serial three-contribution schedule, publishing and recovery rules.
+
+</INSTRUCTIONS>
+
+---
+
+<environment_context>
+  <cwd>/Users/puneetpalsingh/Documents/Code/OSSplayground/Entire/cli</cwd>
+  <shell>zsh</shell>
+  <current_date>2026-12-03</current_date>
+  <timezone>Asia/Kolkata</timezone>
+  <filesystem><workspace_roots><root>/Users/puneetpalsingh/Documents/Code/OSSplayground/Entire/cli</root><root>/Users/puneetpalsingh/Documents/Code/dev/Shadowbox/shadowbox</root></workspace_roots><permission_profile type="disabled"><file_system type="unrestricted" /></permission_profile></filesystem>
+</environment_context>
+
+---
+
+<environment_context>
+  <current_date>2026-12-04</current_date>
+  <timezone>Asia/Kolkata</timezone>
+  <filesystem><workspace_roots><root>/Users/puneetpalsingh/Documents/Code/OSSplayground/Entire/cli</root><root>/Users/puneetpalsingh/Documents/Code/dev/Shadowbox/shadowbox</root><root>/Users/puneetpalsingh/.codex/visualizations/2026/12/03/01a23cc4-2313-7730-bb93-469a80c5be8d</root></workspace_roots><permission_profile type="disabled"><file_system type="unrestricted" /></permission_profile></filesystem>
+</environment_context>
+
+---
+
+check my other PRs for better PR and issue tempalate but keep the lnaguage very simple for humans
+
+---
+
+I meant update PR #3288 on GitHub with the simpler description and issue too.
+
+---
+
+PR title?
+
+---
+
+somethng better?
+
+---
+
+simpler?
+
+---
+
+**fix(opencode): Fix wrong checkpoints after moving an OpenCode session**
+
+---
+
+some like this.
+
+---
+
+what you say?
+
+---
+
+cool
